@@ -1,0 +1,119 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<title>survey😅</title>
+<style>
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    margin-top: 100px;
+    overflow: hidden;
+}
+
+
+h1 {
+    font-size: 30px;
+}
+
+
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 10px;
+    border: none;
+    transition: 0.3s;
+}
+
+
+#yes {
+    background-color: #ff4d6d;
+    color: white;
+}
+
+
+#no {
+    background-color: #444;
+    color: white;
+}
+</style>
+</head>
+
+
+<body>
+
+
+<h1>Joy², will you be my Valentine? 💘</h1>
+
+
+<button id="yes" onclick="showLove()">Yes ❤️</button>
+<button id="no" onclick="shrinkNo()">No 😢</button>
+
+
+<script>
+let noSize = 18;
+
+
+function shrinkNo() {
+    let noButton = document.getElementById("no");
+    noSize -= 3;
+
+
+    if (noSize <= 5) {
+        noButton.innerHTML = "Okay fine 😭";
+    }
+
+
+    noButton.style.fontSize = noSize + "px";
+    noButton.style.padding = (noSize) + "px " + (noSize*2) + "px";
+}
+
+
+function showLove() {
+    document.body.innerHTML = `
+    <iframe width="0" height="0"
+    src="https://www.youtube.com/embed/CHk5SWVO4p8?autoplay=1&loop=1&playlist=CHk5SWVO4p8"
+    frameborder="0"
+    allow="autoplay">
+    </iframe>
+
+
+    <h1 style="font-size:40px;">💖 Happy Valentine’s Day, Joy² 💖</h1>
+
+
+    <p style="font-size:20px; width:70%; margin:auto; line-height:1.8; text-align:left;">
+Hi Joy², happy Valentine’s Day 🤍<br><br>
+
+
+Thank you for accepting me as your Valentine’s date that already made my day, HAHAHA.<br><br>
+
+
+Bitaw, I was planning to give you chocolates and flowers unta, but sadly, the world is against my plan kay naa ko sa Tabogon. But that doesn’t matter.<br><br>
+
+
+Thank you, Joy², kay after sa unsay na hitabo nato, you still managad gihapon nako. I know medyo awkward usahay, but I hope dili gihapon ka magbag-o.<br><br>
+
+
+I know you’re not ready for a relationship, and I completely respect that. I’m not here to rush you or change your mind.<br><br>
+
+
+I just want you to know that how I feel about you hasn’t changed. I care about you, and I’m willing to wait as long as it takes  not because I have to, but because I want to. At the same time, I’m growing, learning, and becoming better every day. I want to be someone you’ll be proud to have by your side when the time is right.<br><br>
+
+
+No pressure. No expectations. Just someone who genuinely cares about you, your happiness, and your peace.<br><br>
+
+
+Do what makes you happy, Joy². I’ll always be in your corner  cheering for your growth, your success, and your peace. Even if we don’t talk for weeks, I’ll make space for you whenever you need it.<br><br>
+
+
+Happy Valentine’s Day 💌
+    </p>
+    `;
+}
+</script>
+
+
+</body>
+</html>
